@@ -1,0 +1,6 @@
+# Granular privilege delegation rules
+# Target path: /etc/sudoers.d/solvro (permissions: 0440)
+# Always validate syntax before saving: sudo visudo -cf /etc/sudoers.d/solvro
+
+sudo-test ALL=(root) /usr/sbin/shutdown
+sudo-test ALL=(solvroadmin) /usr/bin/whoami
